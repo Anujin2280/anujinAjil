@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+.env*
+.venv*
+**/__pycache__
+backend/weights
+public/downloads
+*.inkwell.json
+*.zip
